@@ -11,7 +11,7 @@ namespace BankingDB
         public string PersonalNumber { get; set; } = string.Empty;
         public string FirstName { get; set; } = string.Empty;
         public string LastName { get; set; } = string.Empty;
-        public DateOnly RegistrationDate { get; set; }
+        public DateTime RegistrationDate { get; set; }
 
     }
 }
