@@ -1,4 +1,4 @@
-﻿/*
+﻿
 using BankingDB;
 using Microsoft.EntityFrameworkCore;
 
@@ -20,4 +20,3 @@ foreach (var item in bankAccount)
     Console.WriteLine($"Balance in Account - {item.AccountID}: {item.Balance}");
 }
 
-*/
