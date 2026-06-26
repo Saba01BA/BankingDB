@@ -7,12 +7,16 @@
       "RelativeMoniker": "D:0:0:{6A95C4B1-E7F8-1CE9-D737-D8502D9D1866}|BankingDB\\BankingDB.csproj|solutionrelative:bankingdb\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{6A95C4B1-E7F8-1CE9-D737-D8502D9D1866}|BankingDB\\BankingDB.csproj|c:\\users\\user\\desktop\\projects\\bankingdb\\bankingdb\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{6A95C4B1-E7F8-1CE9-D737-D8502D9D1866}|BankingDB\\BankingDB.csproj|solutionrelative:bankingdb\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{6A95C4B1-E7F8-1CE9-D737-D8502D9D1866}|BankingDB\\BankingDB.csproj|c:\\users\\user\\desktop\\projects\\bankingdb\\bankingdb\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{6A95C4B1-E7F8-1CE9-D737-D8502D9D1866}|BankingDB\\BankingDB.csproj|solutionrelative:bankingdb\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6A95C4B1-E7F8-1CE9-D737-D8502D9D1866}|BankingDB\\BankingDB.csproj|c:\\users\\user\\desktop\\projects\\bankingdb\\bankingdb\\bankaccount.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6A95C4B1-E7F8-1CE9-D737-D8502D9D1866}|BankingDB\\BankingDB.csproj|solutionrelative:bankingdb\\bankaccount.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6A95C4B1-E7F8-1CE9-D737-D8502D9D1866}|BankingDB\\BankingDB.csproj|c:\\users\\user\\desktop\\projects\\bankingdb\\bankingdb\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6A95C4B1-E7F8-1CE9-D737-D8502D9D1866}|BankingDB\\BankingDB.csproj|solutionrelative:bankingdb\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{6A95C4B1-E7F8-1CE9-D737-D8502D9D1866}|BankingDB\\BankingDB.csproj|c:\\users\\user\\desktop\\projects\\bankingdb\\bankingdb\\transactions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -21,10 +25,6 @@
     {
       "AbsoluteMoniker": "D:0:0:{6A95C4B1-E7F8-1CE9-D737-D8502D9D1866}|BankingDB\\BankingDB.csproj|c:\\users\\user\\desktop\\projects\\bankingdb\\bankingdb\\carddetails.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{6A95C4B1-E7F8-1CE9-D737-D8502D9D1866}|BankingDB\\BankingDB.csproj|solutionrelative:bankingdb\\carddetails.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{6A95C4B1-E7F8-1CE9-D737-D8502D9D1866}|BankingDB\\BankingDB.csproj|c:\\users\\user\\desktop\\projects\\bankingdb\\bankingdb\\bankaccount.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{6A95C4B1-E7F8-1CE9-D737-D8502D9D1866}|BankingDB\\BankingDB.csproj|solutionrelative:bankingdb\\bankaccount.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -38,7 +38,7 @@
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 1,
               "Title": "AppDbContext.cs",
               "DocumentMoniker": "C:\\Users\\User\\Desktop\\Projects\\BankingDB\\BankingDB\\AppDbContext.cs",
               "RelativeDocumentMoniker": "BankingDB\\AppDbContext.cs",
@@ -51,7 +51,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 4,
               "Title": "Transactions.cs",
               "DocumentMoniker": "C:\\Users\\User\\Desktop\\Projects\\BankingDB\\BankingDB\\Transactions.cs",
               "RelativeDocumentMoniker": "BankingDB\\Transactions.cs",
@@ -63,7 +63,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
+              "DocumentIndex": 5,
               "Title": "CardDetails.cs",
               "DocumentMoniker": "C:\\Users\\User\\Desktop\\Projects\\BankingDB\\BankingDB\\CardDetails.cs",
               "RelativeDocumentMoniker": "BankingDB\\CardDetails.cs",
@@ -75,7 +75,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 5,
+              "DocumentIndex": 2,
               "Title": "BankAccount.cs",
               "DocumentMoniker": "C:\\Users\\User\\Desktop\\Projects\\BankingDB\\BankingDB\\BankAccount.cs",
               "RelativeDocumentMoniker": "BankingDB\\BankAccount.cs",
@@ -83,11 +83,12 @@
               "RelativeToolTip": "BankingDB\\BankAccount.cs",
               "ViewState": "AgIAAAQAAAAAAAAAAAAAABIAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-06-26T18:09:01.951Z"
+              "WhenOpened": "2026-06-26T18:09:01.951Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 3,
               "Title": "User.cs",
               "DocumentMoniker": "C:\\Users\\User\\Desktop\\Projects\\BankingDB\\BankingDB\\User.cs",
               "RelativeDocumentMoniker": "BankingDB\\User.cs",
@@ -106,7 +107,7 @@
               "RelativeDocumentMoniker": "BankingDB\\Program.cs",
               "ToolTip": "C:\\Users\\User\\Desktop\\Projects\\BankingDB\\BankingDB\\Program.cs*",
               "RelativeToolTip": "BankingDB\\Program.cs*",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAADUAAAAAAAAAAAAgwEMAAABZAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-06-26T18:00:30.877Z",
               "EditorCaption": ""

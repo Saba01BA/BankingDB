@@ -20,3 +20,47 @@ foreach (var item in bankAccount)
     Console.WriteLine($"Balance in Account - {item.AccountID}: {item.Balance}");
 }
 
+var user1 = new User()
+{
+    FirstName = "Giorgi",
+    LastName = "Chavchavadze",
+    PersonalNumber = "90897921",
+    RegistrationDate = DateTime.Now
+};
+
+var exists = context.Users.Any(u => u.PersonalNumber == user1.PersonalNumber);
+if (!exists)
+{
+    context.Add(user1);
+    context.SaveChanges();
+}
+
+var updatedUsers = context.Users.ToList();
+
+Console.WriteLine("==========================");
+foreach (var item in users)
+{
+    Console.WriteLine($"User:{item.FirstName } { item.LastName}");
+}
+
+var account1 = new BankAccount()
+{
+    AccountID = 1020304,
+    AccountNumber="GE1245TVV412313",
+    Balance=10250,
+    Currency="GEL",
+    PersonalNumber = "90897921",
+};
+
+var existsAcc = context.BankAccount.Any(b => b.PersonalNumber == account1.PersonalNumber);
+if (!existsAcc)
+{
+    context.Add(account1);
+    context.SaveChanges();
+}
+
+foreach (var user in updatedUsers)
+{
+    var account = context.BankAccount.FirstOrDefault(b => b.PersonalNumber == user.PersonalNumber);
+    Console.WriteLine($"{user.FirstName} {user.LastName} - Balance: {account?.Balance}");
+}
