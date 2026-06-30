@@ -65,7 +65,36 @@ foreach (var user in updatedUsers)
     Console.WriteLine($"{user.FirstName} {user.LastName} - Balance: {account?.Balance}");
 }
 
-
+/*
 var user11 = bankAccount.Where(x => x.PersonalNumber == "90897921").First();
 user11.Balance += 1000;
 context.SaveChanges();
+*/
+
+var newUser = new User()
+{
+    FirstName = "Lasha",
+    LastName = "Gelovani",
+    PersonalNumber = "000111000",
+    RegistrationDate = DateTime.Now
+};
+/*=======================================
+    ADDED AN ACCOUNT JUST DO DELETE IT
+  =======================================
+exists = context.Users.Any(u => u.PersonalNumber == newUser.PersonalNumber);
+if (!exists)
+{ 
+    context.Add(newUser);
+    context.SaveChanges();
+}
+updatedUsers = context.Users.ToList();
+*/
+
+//i will find a user using PersonalNumber:
+
+var deleteUser = updatedUsers.Where(x => x.PersonalNumber == "000111000").First();
+context.Remove(deleteUser);
+context.SaveChanges();
+
+
+
