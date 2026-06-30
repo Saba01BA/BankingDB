@@ -7,20 +7,20 @@
       "RelativeMoniker": "D:0:0:{6A95C4B1-E7F8-1CE9-D737-D8502D9D1866}|BankingDB\\BankingDB.csproj|solutionrelative:bankingdb\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{6A95C4B1-E7F8-1CE9-D737-D8502D9D1866}|BankingDB\\BankingDB.csproj|c:\\users\\user\\desktop\\projects\\bankingdb\\bankingdb\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{6A95C4B1-E7F8-1CE9-D737-D8502D9D1866}|BankingDB\\BankingDB.csproj|solutionrelative:bankingdb\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{6A95C4B1-E7F8-1CE9-D737-D8502D9D1866}|BankingDB\\BankingDB.csproj|c:\\users\\user\\desktop\\projects\\bankingdb\\bankingdb\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6A95C4B1-E7F8-1CE9-D737-D8502D9D1866}|BankingDB\\BankingDB.csproj|solutionrelative:bankingdb\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{6A95C4B1-E7F8-1CE9-D737-D8502D9D1866}|BankingDB\\BankingDB.csproj|c:\\users\\user\\desktop\\projects\\bankingdb\\bankingdb\\bankaccount.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{6A95C4B1-E7F8-1CE9-D737-D8502D9D1866}|BankingDB\\BankingDB.csproj|solutionrelative:bankingdb\\bankaccount.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{6A95C4B1-E7F8-1CE9-D737-D8502D9D1866}|BankingDB\\BankingDB.csproj|c:\\users\\user\\desktop\\projects\\bankingdb\\bankingdb\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{6A95C4B1-E7F8-1CE9-D737-D8502D9D1866}|BankingDB\\BankingDB.csproj|solutionrelative:bankingdb\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{6A95C4B1-E7F8-1CE9-D737-D8502D9D1866}|BankingDB\\BankingDB.csproj|c:\\users\\user\\desktop\\projects\\bankingdb\\bankingdb\\transactions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{6A95C4B1-E7F8-1CE9-D737-D8502D9D1866}|BankingDB\\BankingDB.csproj|solutionrelative:bankingdb\\transactions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6A95C4B1-E7F8-1CE9-D737-D8502D9D1866}|BankingDB\\BankingDB.csproj|c:\\users\\user\\desktop\\projects\\bankingdb\\bankingdb\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6A95C4B1-E7F8-1CE9-D737-D8502D9D1866}|BankingDB\\BankingDB.csproj|solutionrelative:bankingdb\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{6A95C4B1-E7F8-1CE9-D737-D8502D9D1866}|BankingDB\\BankingDB.csproj|c:\\users\\user\\desktop\\projects\\bankingdb\\bankingdb\\carddetails.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -38,20 +38,20 @@
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 4,
               "Title": "AppDbContext.cs",
               "DocumentMoniker": "C:\\Users\\User\\Desktop\\Projects\\BankingDB\\BankingDB\\AppDbContext.cs",
               "RelativeDocumentMoniker": "BankingDB\\AppDbContext.cs",
               "ToolTip": "C:\\Users\\User\\Desktop\\Projects\\BankingDB\\BankingDB\\AppDbContext.cs",
               "RelativeToolTip": "BankingDB\\AppDbContext.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAJAAAAAAAAAA==",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-06-26T18:41:23.347Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
+              "DocumentIndex": 3,
               "Title": "Transactions.cs",
               "DocumentMoniker": "C:\\Users\\User\\Desktop\\Projects\\BankingDB\\BankingDB\\Transactions.cs",
               "RelativeDocumentMoniker": "BankingDB\\Transactions.cs",
@@ -59,7 +59,8 @@
               "RelativeToolTip": "BankingDB\\Transactions.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-06-26T18:20:38.818Z"
+              "WhenOpened": "2026-06-26T18:20:38.818Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
@@ -71,7 +72,8 @@
               "RelativeToolTip": "BankingDB\\CardDetails.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAqAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-06-26T18:17:13.909Z"
+              "WhenOpened": "2026-06-26T18:17:13.909Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
@@ -88,7 +90,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 1,
               "Title": "User.cs",
               "DocumentMoniker": "C:\\Users\\User\\Desktop\\Projects\\BankingDB\\BankingDB\\User.cs",
               "RelativeDocumentMoniker": "BankingDB\\User.cs",
@@ -105,9 +107,9 @@
               "Title": "Program.cs",
               "DocumentMoniker": "C:\\Users\\User\\Desktop\\Projects\\BankingDB\\BankingDB\\Program.cs",
               "RelativeDocumentMoniker": "BankingDB\\Program.cs",
-              "ToolTip": "C:\\Users\\User\\Desktop\\Projects\\BankingDB\\BankingDB\\Program.cs*",
-              "RelativeToolTip": "BankingDB\\Program.cs*",
-              "ViewState": "AgIAADUAAAAAAAAAAAAgwDwAAAAAAAAAAAAAAA==",
+              "ToolTip": "C:\\Users\\User\\Desktop\\Projects\\BankingDB\\BankingDB\\Program.cs",
+              "RelativeToolTip": "BankingDB\\Program.cs",
+              "ViewState": "AgIAADEAAAAAAAAAAAAYwEYAAAAWAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-06-26T18:00:30.877Z",
               "EditorCaption": ""

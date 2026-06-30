@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("BankingDB")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+30d1fa7a00beefe2798a6897162038817eb24dde")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+79ee9a1d8fa2a4c6896f6e674fe4b389310ec3cb")]
 [assembly: System.Reflection.AssemblyProductAttribute("BankingDB")]
 [assembly: System.Reflection.AssemblyTitleAttribute("BankingDB")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

@@ -64,3 +64,8 @@ foreach (var user in updatedUsers)
     var account = context.BankAccount.FirstOrDefault(b => b.PersonalNumber == user.PersonalNumber);
     Console.WriteLine($"{user.FirstName} {user.LastName} - Balance: {account?.Balance}");
 }
+
+
+var user11 = bankAccount.Where(x => x.PersonalNumber == "90897921").First();
+user11.Balance += 1000;
+context.SaveChanges();
